@@ -88,4 +88,4 @@ low와 high 사이에 답이 있다는 약속을 지키며 범위를 줄입니�
 ## 🚀 이어 풀어 볼 문제
 
 - [징검다리 건너기](https://school.programmers.co.kr/learn/courses/30/lessons/64062) (`64062`) — 가장 큰 답을 찾는 이분 탐색으로 넓혀 봅니다.
-- [금과 은 운반하기](https://school.programmers.co.kr/learn/courses/30/lessons/86053) (`86053`) — 시간을 정하고 확인하는 생각을 더 복잡한 조건에 적용합니다.
+- [징검다리](https://school.programmers.co.kr/learn/courses/30/lessons/43236) (`43236`) — 바위를 몇 개 없앨 때 거리의 최솟값을 가장 크게 만드는 문제로, Level 4 Core에서 이어서 다룹니다.
