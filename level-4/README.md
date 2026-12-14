@@ -107,6 +107,7 @@ Python은 1초에 대략 천만 번 안팎의 단순 연산을 처리한다고 �
 | 28 | [기둥과 보 설치](28-pillars-and-beams/README.md) | 60061 | 3 | 2020 KAKAO BLIND RECRUITMENT | 규칙 확인 함수, 되돌리기 | 해설·풀이 준비됨 |
 | 29 | [공 이동 시뮬레이션](29-ball-movement/README.md) | 87391 | 3 | 월간 코드 챌린지 시즌3 | 거꾸로 시뮬레이션, 구간 | 해설·풀이 준비됨 |
 | 30 | [행렬과 연산](30-matrix-operations/README.md) | 118670 | 4 | 2022 KAKAO TECH INTERNSHIP | deque로 경계만 옮기기 | 해설·풀이 준비됨 |
+
 ## ✅ 학습 완료 확인
 
 Core 30문제의 해설과 풀이가 준비되어 있습니다. 확인된 학습 완료는 0문제이며 자료 작성과 로컬 검사는 프로그래머스 채점 통과를 뜻하지 않습니다.

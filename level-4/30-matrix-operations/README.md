@@ -83,8 +83,8 @@ def solution(rc, operations):
             left.append(middle[-1].popleft())
 
     answer = []
-    for index in range(len(rc)):
-        answer.append([left[index]] + list(middle[index]) + [right[index]])
+    for first, inner, last in zip(left, middle, right):
+        answer.append([first] + list(inner) + [last])
     return answer
 ```
 
@@ -95,6 +95,8 @@ deque는 양쪽 끝에서 넣고 빼는 일이 O(1)입니다. pop()과 append()�
 Rotate의 네 줄은 순서가 중요합니다. 1번에서 첫 행 middle에 원소를 넣은 다음 2번에서 맨 뒤를 꺼내므로, 열이 2개라 middle이 비어 있어도 방금 넣은 원소가 그대로 right로 넘어갑니다.
 
 ShiftRow의 middle.appendleft(middle.pop())은 행 deque 자체를 옮기므로 행 안의 원소는 건드리지 않습니다.
+
+마지막 합치기에서는 zip()으로 세 deque를 앞에서부터 한 행씩 함께 읽습니다. deque는 양쪽 끝은 빠르지만 middle[index]처럼 가운데를 번호로 읽으면 끝에서부터 찾아가야 해서 느립니다. 그래서 번호 대신 순서대로 읽습니다.
 
 ```text
 Rotate 후   left [4, 5]   middle [[1], [6]]   right [2, 3]

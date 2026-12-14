@@ -116,5 +116,5 @@ all(...)은 모든 값이 조건을 만족할 때 True입니다.
 
 ## 🚀 이어 풀어 볼 문제
 
-- [2차원 동전 뒤집기](https://school.programmers.co.kr/learn/courses/30/lessons/131703) (`131703`) — 일부만 정하면 나머지가 결정되는 비슷한 구조입니다.
+- [2차원 동전 뒤집기](https://school.programmers.co.kr/learn/courses/30/lessons/131703) (`131703`) — 조작 한 번이 여러 칸을 함께 바꾸는 판을 다른 규칙으로 다뤄 봅니다.
 - [타겟 넘버](https://school.programmers.co.kr/learn/courses/30/lessons/43165) (`43165`) — 모든 선택을 시도하는 완전탐색의 기본형입니다.

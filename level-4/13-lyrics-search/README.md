@@ -118,5 +118,5 @@ bisect_right("mozz")             2
 
 ## 🚀 이어 풀어 볼 문제
 
-- [\[3차\] 자동완성](https://school.programmers.co.kr/learn/courses/30/lessons/17685) (`17685`) — 접두사를 다루는 트라이 문제입니다.
+- [\[3차\] 자동완성](https://school.programmers.co.kr/learn/courses/30/lessons/17685) (`17685`) — 여러 단어의 접두사를 함께 다루는 문제를 다른 조건으로 만나 봅니다.
 - [전화번호 목록](https://school.programmers.co.kr/learn/courses/30/lessons/42577) (`42577`) — 정렬하면 접두사가 이웃한다는 성질을 복습합니다.

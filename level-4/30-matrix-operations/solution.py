@@ -18,6 +18,6 @@ def solution(rc, operations):
             left.append(middle[-1].popleft())
 
     answer = []
-    for index in range(len(rc)):
-        answer.append([left[index]] + list(middle[index]) + [right[index]])
+    for first, inner, last in zip(left, middle, right):
+        answer.append([first] + list(inner) + [last])
     return answer
